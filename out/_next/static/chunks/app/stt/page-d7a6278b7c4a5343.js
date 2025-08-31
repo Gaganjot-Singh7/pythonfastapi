@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[648],{21:(e,r,n)=>{"use strict";n.r(r),n.d(r,{default:()=>s});var t=n(5155);function s(){return(0,t.jsx)(t.Fragment,{children:"record a voice and get a text"})}n(2115)},2170:(e,r,n)=>{Promise.resolve().then(n.bind(n,21))}},e=>{e.O(0,[441,255,358],()=>e(e.s=2170)),_N_E=e.O()}]);
